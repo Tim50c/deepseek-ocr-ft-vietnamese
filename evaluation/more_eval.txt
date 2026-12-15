@@ -1,0 +1,124 @@
+================================================================================
+BASELINE MODEL STATISTICS
+================================================================================
+  Overall CER (Concatenated): 0.4431 (44.31%)
+  Average CER per Row: 0.4577 (45.77%)
+  Median CER: 0.3537 (35.37%)
+  Max CER: 1.9118 (191.18%)
+  Min CER: 0.0000 (0.00%)
+  Std Dev: 0.3166
+  Total Samples: 200
+
+================================================================================
+FINE-TUNED MODEL STATISTICS
+================================================================================
+  Overall CER (Concatenated): 0.1261 (12.61%)
+  Average CER per Row: 0.1366 (13.66%)
+  Median CER: 0.0827 (8.27%)
+  Max CER: 1.0000 (100.00%)
+  Min CER: 0.0000 (0.00%)
+  Std Dev: 0.1581
+  Total Samples: 200
+
+================================================================================
+IMPROVEMENT METRICS (BASIC)
+================================================================================
+  Baseline Average CER:   0.4577 (45.77%)
+  Fine-tuned Average CER: 0.1366 (13.66%)
+  Absolute Improvement:   0.3211 (32.11%)
+  Relative Improvement:   70.16%
+
+  Samples where fine-tuned is better:  195 (97.5%)
+  Samples with same performance:        3 (1.5%)
+  Samples where baseline is better:     2 (1.0%)
+
+====================================================================================================      
+CER BUCKET DISTRIBUTION COMPARISON
+====================================================================================================      
+
+Bucket                    Baseline Count  Baseline %   Finetuned Count Finetuned %  Δ Count
+----------------------------------------------------------------------------------------------------      
+0.0 (Perfect)             1                      0.5% 34                    17.0% +33
+0.0-0.1 (Excellent)       10                     5.0% 84                    42.0% +74
+0.1-0.2 (Good)            33                    16.5% 34                    17.0% +1
+0.2-0.3 (Fair)            42                    21.0% 13                     6.5% -29
+0.3-0.4 (Poor)            23                    11.5% 19                     9.5% -4
+0.4-0.5 (Very Poor)       16                     8.0% 13                     6.5% -3
+0.5-0.75 (Bad)            38                    19.0% 1                      0.5% -37
+0.75-1.0 (Very Bad)       30                    15.0% 2                      1.0% -28
+>1.0 (Extremely Bad)      7                      3.5% 0                      0.0% -7
+
+====================================================================================================      
+ACCURACY AT DIFFERENT CER THRESHOLDS
+====================================================================================================      
+
+Threshold                 Baseline %      Finetuned %     Improvement
+----------------------------------------------------------------------------------------------------      
+Perfect (CER=0)                    0.5%           17.0%         +16.5%
+CER ≤ 0.05                         0.5%           39.0%         +38.5%
+CER ≤ 0.1                          5.5%           59.0%         +53.5%
+CER ≤ 0.15                        11.5%           70.0%         +58.5%
+CER ≤ 0.2                         22.0%           76.0%         +54.0%
+CER ≤ 0.25                        34.0%           80.5%         +46.5%
+CER ≤ 0.3                         43.0%           82.5%         +39.5%
+CER ≤ 0.5                         62.5%           98.5%         +36.0%
+
+====================================================================================================      
+EXTENDED STATISTICS COMPARISON
+====================================================================================================      
+
+Metric                              Baseline                  Finetuned
+----------------------------------------------------------------------------------------------------      
+25th Percentile (Q1)                0.2098                    0.0274
+50th Percentile (Q2/Median)         0.3537                    0.0827
+75th Percentile (Q3)                0.7074                    0.1973
+90th Percentile                     0.8526                    0.3837
+95th Percentile                     0.9412                    0.4264
+Interquartile Range (IQR)           0.4976                    0.1699
+Average WER                         0.7929 (79.29%)           0.2863 (28.63%)
+Median WER                          0.7947 (79.47%)           0.2143 (21.43%)
+Total Ground Truth Characters       13025                     13025
+Total Predicted Characters          13644                     12983
+Character Count Difference          619                       42
+Total Ground Truth Words            2989                      2989
+Total Predicted Words               2909                      2982
+
+====================================================================================================      
+IMPROVEMENT MAGNITUDE ANALYSIS (Baseline CER - Finetuned CER)
+====================================================================================================      
+
+Category                            Count      Percentage
+------------------------------------------------------------
+Large Improvement (≥30%)            82               41.0%
+Moderate Improvement (10-30%)       84               42.0%
+Small Improvement (0-10%)           29               14.5%
+No Change                           3                 1.5%
+Small Regression (0-10%)            0                 0.0%
+Large Regression (≥10%)             2                 1.0%
+
+------------------------------------------------------------
+Average Improvement per Sample:  0.3211 (32.11%)
+Median Improvement per Sample:   0.2410 (24.10%)
+Best Single Improvement:         1.5294 (152.94%)
+Worst Single Regression:         -0.2308 (-23.08%)
+
+====================================================================================================      
+EVALUATION SUMMARY
+====================================================================================================      
+
+📊 Total Samples Evaluated: 200
+
+🎯 Overall Performance:
+   • Baseline CER:   0.4577 (45.77%)
+   • Finetuned CER:  0.1366 (13.66%)
+   • Improvement:    0.3211 (70.2% relative)
+
+📈 Quality Breakdown (Finetuned Model):
+   • Perfect (CER=0):      34 samples (17.0%)
+   • Excellent (CER≤0.1):  118 samples (59.0%)
+   • Good (CER≤0.2):       152 samples
+
+🔄 Improvement Analysis:
+   • Improved:  195 samples (97.5%)
+   • Same:      3 samples (1.5%)
+   • Regressed: 2 samples (1.0%)
